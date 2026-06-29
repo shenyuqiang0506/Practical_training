@@ -9,4 +9,9 @@ public class HelloController {
     public String hello() {
         return "等你很久了";
     }
+
+    @GetMapping("/hi")
+    public String hi(){
+        return "hi";
+    }
 }
