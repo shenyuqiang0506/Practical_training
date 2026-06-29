@@ -18,7 +18,10 @@
 
     <name>xxx</name>
     <description>xxx</description>
-    
+    <modules>
+        <module>demo</module>
+    </modules>
+
     <properties>
         <java.version>21</java.version>
         <maven.compiler.source>${java.version}</maven.compiler.source>
