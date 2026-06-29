@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>申宇强 - 在线简历</title>
+    <style>
+        :root {
+            --main-color: #2c3e50;
+            --secondary-color: #34495e;
+            --accent-color: #3498db;
+            --text-color: #333;
+            --bg-color: #f0f2f5;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .resume-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 50px 60px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            border-radius: 8px;
+            position: relative;
+        }
+        .nav-back {
+            position: absolute;
+            top: -30px;
+            left: 0;
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+        .nav-back:hover {
+            color: var(--accent-color);
+        }
+        header {
+            border-bottom: 2px solid var(--main-color);
+            padding-bottom: 25px;
+            margin-bottom: 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+        .header-left h1 {
+            margin: 0;
+            font-size: 2.8rem;
+            color: var(--main-color);
+            letter-spacing: 2px;
+        }
+        .header-left p {
+            margin: 8px 0 0;
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            font-weight: 500;
+        }
+        .header-right {
+            text-align: right;
+            font-size: 0.95rem;
+            color: #555;
+            line-height: 1.8;
+        }
+        .header-right a {
+            color: var(--main-color);
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-bottom 0.2s;
+        }
+        .header-right a:hover {
+            border-bottom: 1px solid var(--accent-color);
+            color: var(--accent-color);
+        }
+        section {
+            margin-bottom: 35px;
+        }
+        h2 {
+            color: var(--main-color);
+            font-size: 1.4rem;
+            text-transform: uppercase;
+            border-left: 5px solid var(--accent-color);
+            padding-left: 12px;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+        .resume-item {
+            margin-bottom: 25px;
+        }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+        .item-title {
+            font-weight: bold;
+            font-size: 1.15rem;
+            color: var(--main-color);
+        }
+        .item-date {
+            color: #7f8c8d;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+        .item-subtitle {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 12px;
+        }
+        ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+            color: #444;
+        }
+        /* 技能网格布局 */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .skill-box {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 6px;
+            border: 1px solid #e9ecef;
+        }
+        .skill-category {
+            font-weight: bold;
+            color: var(--main-color);
+            margin-bottom: 8px;
+            display: block;
+            font-size: 1.05rem;
+        }
+        .skill-list {
+            color: #555;
+            font-size: 0.95rem;
+        }
+        /* 打印样式优化 */
+        @media print {
+            body { background-color: white; padding: 0; }
+            .resume-container { box-shadow: none; padding: 0; margin: 0; max-width: 100%; }
+            .nav-back { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <a href="/" class="nav-back">← 返回主页</a>
+
+        <header>
+            <div class="header-left">
+                <h1>申宇强</h1>
+                <p>后端开发工程师 / 考研备战中</p>
+            </div>
+            <div class="header-right">
+                <div>📍 福建省，厦门市</div>
+                <div>📧 <a href="mailto:your_email@example.com">点击补充邮箱</a></div>
+                <div>🌐 <a href="/">在线主页</a></div>
+            </div>
+        </header>
+
+        <section>
+            <h2>教育背景</h2>
+            <div class="resume-item">
+                <div class="item-header">
+                    <span class="item-title">厦门理工学院</span>
+                    <span class="item-date">预计 2027年 毕业</span>
+                </div>
+                <div class="item-subtitle">计算机科学与软件工程 · 本科学位</div>
+                <ul>
+                    <li>主修课程：数据结构、计算机组成原理、操作系统、计算机网络等。</li>
+                    <li>目前正积极备考全国硕士研究生统一招生考试，主攻 408 计算机专业基础综合及高等数学。</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>项目经历</h2>
+            <div class="resume-item">
+                <div class="item-header">
+                    <span class="item-title">高校自动化考试与阅卷系统</span>
+                    <span class="item-date">2026年 3月</span>
+                </div>
+                <div class="item-subtitle">核心开发者 (Spring Boot + Vue 3)</div>
+                <ul>
+                    <li>作为大学学期期末核心项目，主导设计并实现了一套具备自动化阅卷能力的在线考试平台。</li>
+                    <li>在后端引入遗传算法实现智能组卷功能，显著提升了试卷难度控制的科学性与随机性。</li>
+                    <li>独立完成 MySQL 数据库表结构设计与脚本编写，并解决了前端 Vite 构建与部署的各项技术难题。</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>专业技能</h2>
+            <div class="skills-grid">
+                <div class="skill-box">
+                    <span class="skill-category">编程语言</span>
+                    <span class="skill-list">Python, SQL, HTML/CSS/JavaScript, Java</span>
+                </div>
+                <div class="skill-box">
+                    <span class="skill-category">框架与工具</span>
+                    <span class="skill-list">Spring Boot, Vue, Vite, Docker, Git, Homebrew, uv</span>
+                </div>
+                <div class="skill-box">
+                    <span class="skill-category">云服务与基础设施</span>
+                    <span class="skill-list">AWS, Google Cloud, Cloudflare, OpenWrt 软路由, SMB跨平台共享</span>
+                </div>
+                <div class="skill-box">
+                    <span class="skill-category">AI 与提效</span>
+                    <span class="skill-list">GitHub Copilot, 大模型调优基础, OpenRouter API 对接</span>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
