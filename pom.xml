@@ -20,6 +20,7 @@
     <description>xxx</description>
     <modules>
         <module>demo</module>
+        <module>User</module>
     </modules>
 
     <properties>
